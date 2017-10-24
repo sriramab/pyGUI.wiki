@@ -1,6 +1,7 @@
-##QWidget Class
+## QWidget Class
 
 #### In-exhaustive list of QWidget of UI elements
+
 * QGroupBox
 * 1. QLabel
 * QTextEdit
@@ -14,9 +15,13 @@
 * QComboBox (two forms: choose, editable)
 * QLabel
 
+## Main Bar
+
 * QMenuBar - Top Menu
 * QToolBar - Ribbon
 * QTabWidget - Tab
+
+## Q other widget
 
 * QVerticalBar
 * QDial
