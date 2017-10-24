@@ -51,10 +51,21 @@ button.clicked.connect(self.close)
 ### link to our function
 
 ```python
-button.clicked.connect(self.mydef)
+button.clicked.connect(self.close)
 # or
 button.clicked.connect(self.mydef)
 
 def mydef(self, text):
   self.label.setText(text)
+```
+
+## Customise layout
+
+* QVBoxLayout() - n rows, 1 column
+* QHBoxLayout() - 1 row, n columns
+* QGridLayout() - n row, m columns
+* QFormLayout() - n rows, 2 column
+
+```python
+# Grid layout works as a matrix (row, column) indices.
 ```
