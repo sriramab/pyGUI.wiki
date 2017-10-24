@@ -39,3 +39,22 @@ self.setLayout(layout)
 # python_events: textchange, clicked and many for as many widgets
 
 ```
+
+### link event to a handler, we need to connect them
+
+```python
+button.clicked.connect(self.close) 
+#here connect is used to link button and code
+
+```
+
+### link to our function
+
+```python
+button.clicked.connect(self.mydef)
+# or
+button.clicked.connect(self.mydef)
+
+def mydef(self, text):
+  self.label.setText(text)
+```
