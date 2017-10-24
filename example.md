@@ -67,5 +67,5 @@ def mydef(self, text):
 * QFormLayout() - n rows, 2 column
 
 ```python
-# Grid layout works as a matrix (row, column) indices.
+# Grid layout works as a matrix (row, column) indices. _indices_ start from 0
 ```
