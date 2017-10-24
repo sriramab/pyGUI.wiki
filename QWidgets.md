@@ -3,7 +3,7 @@
 #### In-exhaustive list of QWidget of UI elements
 
 * QGroupBox
-* 1. QLabel
+* QLabel
 * QTextEdit
 * QDateEdit (spin button, calendar)
 * QTimeEdit
@@ -39,7 +39,7 @@
 * QTreeWidget
 * QTableWidget
 
-#### Main
+## Main
 * QDialog
 * QMainWindow
 
