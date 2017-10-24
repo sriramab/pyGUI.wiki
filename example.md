@@ -29,3 +29,13 @@ layout.addWidget(button)
 
 self.setLayout(layout)
 ```
+
+# EVENTS add user interaction to the Dialog application
+
+```python
+# event means a verb: moving a mouse, clicking button, a keyboard click
+# capture-event (handle, take action, event listener)
+# link event to nothing, system function, user function ---> def function:
+# python_events: textchange, clicked and many for as many widgets
+
+```
